@@ -84,174 +84,6 @@
   </channel>
   
   
-  <programme channel="walkertexasranger.fr" start="20261216133700 +0100" stop="20261216142500 +0100">
-    
-    
-    <title>Walker Texas Ranger: Au delà de la frontière (2ème partie)</title>
-    
-    
-    <episode-num system="onscreen">S03E18</episode-num>
-    
-    
-    <episode-num system="pluto">61162342483fb10013a93dda</episode-num>
-    
-    
-    <episode-num system="original-air-date">19960224000000 +0000</episode-num>
-    
-    
-    <desc>Lorsque Walker découvre qu'un groupe d'Américains fait entrer illégalement des ressortissants mexicains aux États-Unis pour les vendre comme esclaves, il décide seul de s’infiltrer en tant que paysan mexicain pour faire échouer l'opération.</desc>
-    
-    
-    <icon src="https://images.pluto.tv/series/61162089bd1d980013b02ffd/tile_1747381007928.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    
-    
-    <date>19960224</date>
-    
-    
-    <series-id system="pluto">61162089bd1d980013b02ffd</series-id>
-    
-    
-    <sub-title>Au delà de la frontière (2ème partie)</sub-title>
-    
-    
-    <category>Series</category>
-    
-    
-    <category>Western</category>
-    
-    
-    <category>Action</category>
-    
-  
-  </programme>
-  
-  
-  <programme channel="walkertexasranger.fr" start="20261216142500 +0100" stop="20261216151700 +0100">
-    
-    
-    <title>Walker Texas Ranger: Duel sans merci</title>
-    
-    
-    <episode-num system="onscreen">S03E19</episode-num>
-    
-    
-    <episode-num system="pluto">61162342483fb10013a93e15</episode-num>
-    
-    
-    <episode-num system="original-air-date">19960309000000 +0000</episode-num>
-    
-    
-    <desc>Lorsque Walker élimine un trafiquant d'armes lors d'un coup de filet, le frère du défunt décide de se venger en utilisant C.D. comme appât pour attirer Walker dans un piège.</desc>
-    
-    
-    <icon src="https://images.pluto.tv/series/61162089bd1d980013b02ffd/tile_1747381007928.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    
-    
-    <date>19960309</date>
-    
-    
-    <series-id system="pluto">61162089bd1d980013b02ffd</series-id>
-    
-    
-    <sub-title>Duel sans merci</sub-title>
-    
-    
-    <category>Series</category>
-    
-    
-    <category>Western</category>
-    
-    
-    <category>Action</category>
-    
-  
-  </programme>
-  
-  
-  <programme channel="walkertexasranger.fr" start="20261216151700 +0100" stop="20261216160700 +0100">
-    
-    
-    <title>Walker Texas Ranger: Gros plan sur les rangers</title>
-    
-    
-    <episode-num system="onscreen">S03E20</episode-num>
-    
-    
-    <episode-num system="pluto">61162341483fb10013a93ce0</episode-num>
-    
-    
-    <episode-num system="original-air-date">19960323000000 +0000</episode-num>
-    
-    
-    <desc>Lorsqu’une journaliste de télévision demande à filmer les Rangers en action pour une émission policière nationale, ni Walker ni Trivette ne veulent participer, jusqu'à ce qu'ils rencontrent la belle journaliste.</desc>
-    
-    
-    <icon src="https://images.pluto.tv/series/61162089bd1d980013b02ffd/tile_1747381007928.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    
-    
-    <date>19960323</date>
-    
-    
-    <series-id system="pluto">61162089bd1d980013b02ffd</series-id>
-    
-    
-    <sub-title>Gros plan sur les rangers</sub-title>
-    
-    
-    <category>Series</category>
-    
-    
-    <category>Western</category>
-    
-    
-    <category>Action</category>
-    
-  
-  </programme>
-  
-  
-  <programme channel="walkertexasranger.fr" start="20261216160700 +0100" stop="20261216165800 +0100">
-    
-    
-    <title>Walker Texas Ranger: Amnésie</title>
-    
-    
-    <episode-num system="onscreen">S03E21</episode-num>
-    
-    
-    <episode-num system="pluto">6116233e483fb10013a93c7e</episode-num>
-    
-    
-    <episode-num system="original-air-date">19960406000000 +0000</episode-num>
-    
-    
-    <desc>Walker s’infiltre dans un casino pour démanteler un réseau de blanchiment d'argent mis en place par le propriétaire. Il est assommé et se réveille amnésique au moment où il est jeté dehors par une jeune croupière de blackjack.</desc>
-    
-    
-    <icon src="https://images.pluto.tv/series/61162089bd1d980013b02ffd/tile_1747381007928.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    
-    
-    <date>19960406</date>
-    
-    
-    <series-id system="pluto">61162089bd1d980013b02ffd</series-id>
-    
-    
-    <sub-title>Amnésie</sub-title>
-    
-    
-    <category>Series</category>
-    
-    
-    <category>Western</category>
-    
-    
-    <category>Action</category>
-    
-  
-  </programme>
-  
-  
   <programme channel="walkertexasranger.fr" start="20261216165800 +0100" stop="20261216175100 +0100">
     
     
@@ -285,10 +117,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -327,10 +159,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -369,10 +201,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -411,10 +243,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -453,10 +285,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -495,10 +327,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -537,10 +369,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -579,10 +411,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -621,10 +453,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -663,10 +495,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -705,10 +537,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -747,10 +579,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -789,10 +621,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -831,10 +663,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -873,10 +705,10 @@
     <category>Series</category>
     
     
-    <category>Western</category>
-    
-    
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -915,43 +747,43 @@
     <category>Series</category>
     
     
+    <category>Action</category>
+    
+    
     <category>Western</category>
     
-    
-    <category>Action</category>
-    
   
   </programme>
   
   
-  <programme channel="macgyver.fr" start="20261216131000 +0100" stop="20261216140400 +0100">
+  <programme channel="walkertexasranger.fr" start="20261217061300 +0100" stop="20261217070100 +0100">
     
     
-    <title>MacGyver: Dalton, l'espion</title>
+    <title>Walker Texas Ranger: La Cible</title>
     
     
-    <episode-num system="onscreen">S02E17</episode-num>
+    <episode-num system="onscreen">S04E12</episode-num>
     
     
-    <episode-num system="pluto">6360c0086089a7001374ae4d</episode-num>
+    <episode-num system="pluto">6116243a483fb10013a94751</episode-num>
     
     
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
     
     
-    <desc>Travaillant pour la Fondation Phoenix, MacGyver est appelé à l'aide dès qu'une situation périlleuse l'exige.</desc>
+    <desc>L'assassin le plus meurtrier du monde, qui a peut-être été impliqué dans le meurtre de JFK, a été retrouvé à Dallas. Walker doit mettre fin à son règne de terreur avant que l'ambassadeur israélien en visite aux États-Unis ne devienne sa prochaine victime.</desc>
     
     
-    <icon src="https://images.pluto.tv/series/62c7cda8be1ffb0014f7e9c7/tile_1788166082010.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <icon src="https://images.pluto.tv/series/61162089bd1d980013b02ffd/tile_1747381007928.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     
     
     <date>00010101</date>
     
     
-    <series-id system="pluto">62c7cda8be1ffb0014f7e9c7</series-id>
+    <series-id system="pluto">61162089bd1d980013b02ffd</series-id>
     
     
-    <sub-title>Dalton, l'espion</sub-title>
+    <sub-title>La Cible</sub-title>
     
     
     <category>Series</category>
@@ -959,38 +791,41 @@
     
     <category>Action</category>
     
+    
+    <category>Western</category>
+    
   
   </programme>
   
   
-  <programme channel="macgyver.fr" start="20261216140400 +0100" stop="20261216145700 +0100">
+  <programme channel="walkertexasranger.fr" start="20261217070100 +0100" stop="20261217074900 +0100">
     
     
-    <title>MacGyver: Associés</title>
+    <title>Walker Texas Ranger: Noël dans l’Ouest</title>
     
     
-    <episode-num system="onscreen">S02E18</episode-num>
+    <episode-num system="onscreen">S04E13</episode-num>
     
     
-    <episode-num system="pluto">6360c014fc0c0b0013b0fb58</episode-num>
+    <episode-num system="pluto">61162436483fb10013a94633</episode-num>
     
     
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <episode-num system="original-air-date">19961221000000 +0000</episode-num>
     
     
-    <desc>Travaillant pour la Fondation Phoenix, MacGyver est appelé à l'aide dès qu'une situation périlleuse l'exige.</desc>
+    <desc>À la fête de Noël pour les orphelins chez C.D, Walker raconte une version Ranger d’Un chant de Noël, de Charles Dickens.</desc>
     
     
-    <icon src="https://images.pluto.tv/series/62c7cda8be1ffb0014f7e9c7/tile_1788166082010.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <icon src="https://images.pluto.tv/series/61162089bd1d980013b02ffd/tile_1747381007928.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     
     
-    <date>00010101</date>
+    <date>19961221</date>
     
     
-    <series-id system="pluto">62c7cda8be1ffb0014f7e9c7</series-id>
+    <series-id system="pluto">61162089bd1d980013b02ffd</series-id>
     
     
-    <sub-title>Associés</sub-title>
+    <sub-title>Noël dans l’Ouest</sub-title>
     
     
     <category>Series</category>
@@ -998,38 +833,41 @@
     
     <category>Action</category>
     
+    
+    <category>Western</category>
+    
   
   </programme>
   
   
-  <programme channel="macgyver.fr" start="20261216145700 +0100" stop="20261216155400 +0100">
+  <programme channel="walkertexasranger.fr" start="20261217074900 +0100" stop="20261217083700 +0100">
     
     
-    <title>MacGyver: L'Échapée belle</title>
+    <title>Walker Texas Ranger: Les Survivants</title>
     
     
-    <episode-num system="onscreen">S02E19</episode-num>
+    <episode-num system="onscreen">S04E14</episode-num>
     
     
-    <episode-num system="pluto">62c7cdb1be1ffb0014f7ec4b</episode-num>
+    <episode-num system="pluto">6116243a483fb10013a94807</episode-num>
     
     
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <episode-num system="original-air-date">19970111000000 +0000</episode-num>
     
     
-    <desc>Travaillant pour la Fondation Phoenix, MacGyver est appelé à l'aide dès qu'une situation périlleuse l'exige.</desc>
+    <desc>Walker et Charlie Brooks (guest-star Terry Kiser), un témoin clé qu’il escorte, survivent miraculeusement lorsque leur avion explose au-dessus de l’Utah. Walker doit mettre en sécurité le groupe de survivants, dont une femme sur le point d’accoucher.</desc>
     
     
-    <icon src="https://images.pluto.tv/series/62c7cda8be1ffb0014f7e9c7/tile_1788166082010.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <icon src="https://images.pluto.tv/series/61162089bd1d980013b02ffd/tile_1747381007928.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     
     
-    <date>00010101</date>
+    <date>19970111</date>
     
     
-    <series-id system="pluto">62c7cda8be1ffb0014f7e9c7</series-id>
+    <series-id system="pluto">61162089bd1d980013b02ffd</series-id>
     
     
-    <sub-title>L'Échapée belle</sub-title>
+    <sub-title>Les Survivants</sub-title>
     
     
     <category>Series</category>
@@ -1037,44 +875,50 @@
     
     <category>Action</category>
     
+    
+    <category>Western</category>
+    
   
   </programme>
   
   
-  <programme channel="macgyver.fr" start="20261216155400 +0100" stop="20261216164900 +0100">
+  <programme channel="walkertexasranger.fr" start="20261217083700 +0100" stop="20261217092500 +0100">
     
     
-    <title>MacGyver: Amis</title>
+    <title>Walker Texas Ranger: Dernier espoir</title>
     
     
-    <episode-num system="onscreen">S02E20</episode-num>
+    <episode-num system="onscreen">S04E15</episode-num>
     
     
-    <episode-num system="pluto">62c7cdb1be1ffb0014f7ec36</episode-num>
+    <episode-num system="pluto">6116243b483fb10013a94873</episode-num>
     
     
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <episode-num system="original-air-date">19970118000000 +0000</episode-num>
     
     
-    <desc>Travaillant pour la Fondation Phoenix, MacGyver est appelé à l'aide dès qu'une situation périlleuse l'exige.</desc>
+    <desc>Walker, Alex, C.D. et Trivette emmènent un groupe d'adolescents défavorisés au Ranger Camp pour un week-end de retraite, sans savoir que l'un des garçons a volé une somme d’argent à des trafiquants de drogue. Leurs vies sont en danger.</desc>
     
     
-    <icon src="https://images.pluto.tv/series/62c7cda8be1ffb0014f7e9c7/tile_1788166082010.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <icon src="https://images.pluto.tv/series/61162089bd1d980013b02ffd/tile_1747381007928.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     
     
-    <date>00010101</date>
+    <date>19970118</date>
     
     
-    <series-id system="pluto">62c7cda8be1ffb0014f7e9c7</series-id>
+    <series-id system="pluto">61162089bd1d980013b02ffd</series-id>
     
     
-    <sub-title>Amis</sub-title>
+    <sub-title>Dernier espoir</sub-title>
     
     
     <category>Series</category>
     
     
     <category>Action</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -1665,6 +1509,123 @@
   </programme>
   
   
+  <programme channel="macgyver.fr" start="20261217065000 +0100" stop="20261217074600 +0100">
+    
+    
+    <title>MacGyver: Terrain glissant</title>
+    
+    
+    <episode-num system="onscreen">S03E14</episode-num>
+    
+    
+    <episode-num system="pluto">62c7cdd118de520013780b3e</episode-num>
+    
+    
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    
+    
+    <desc>Travaillant pour la Fondation Phoenix, MacGyver est appelé à l'aide dès qu'une situation périlleuse l'exige.</desc>
+    
+    
+    <icon src="https://images.pluto.tv/series/62c7cda8be1ffb0014f7e9c7/tile_1788166082010.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    
+    
+    <date>00010101</date>
+    
+    
+    <series-id system="pluto">62c7cda8be1ffb0014f7e9c7</series-id>
+    
+    
+    <sub-title>Terrain glissant</sub-title>
+    
+    
+    <category>Series</category>
+    
+    
+    <category>Action</category>
+    
+  
+  </programme>
+  
+  
+  <programme channel="macgyver.fr" start="20261217074600 +0100" stop="20261217084100 +0100">
+    
+    
+    <title>MacGyver: La négociatrice</title>
+    
+    
+    <episode-num system="onscreen">S03E15</episode-num>
+    
+    
+    <episode-num system="pluto">62c7cdcf18de520013780aeb</episode-num>
+    
+    
+    <episode-num system="original-air-date">19880307000000 +0000</episode-num>
+    
+    
+    <desc>Travaillant pour la Fondation Phoenix, MacGyver est appelé à l'aide dès qu'une situation périlleuse l'exige.</desc>
+    
+    
+    <icon src="https://images.pluto.tv/series/62c7cda8be1ffb0014f7e9c7/tile_1788166082010.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    
+    
+    <date>19880307</date>
+    
+    
+    <series-id system="pluto">62c7cda8be1ffb0014f7e9c7</series-id>
+    
+    
+    <sub-title>La négociatrice</sub-title>
+    
+    
+    <category>Series</category>
+    
+    
+    <category>Action</category>
+    
+  
+  </programme>
+  
+  
+  <programme channel="macgyver.fr" start="20261217084100 +0100" stop="20261217093700 +0100">
+    
+    
+    <title>MacGyver: Les Pollueurs</title>
+    
+    
+    <episode-num system="onscreen">S03E16</episode-num>
+    
+    
+    <episode-num system="pluto">62c7cdcf18de520013780abf</episode-num>
+    
+    
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    
+    
+    <desc>Travaillant pour la Fondation Phoenix, MacGyver est appelé à l'aide dès qu'une situation périlleuse l'exige.</desc>
+    
+    
+    <icon src="https://images.pluto.tv/series/62c7cda8be1ffb0014f7e9c7/tile_1788166082010.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    
+    
+    <date>00010101</date>
+    
+    
+    <series-id system="pluto">62c7cda8be1ffb0014f7e9c7</series-id>
+    
+    
+    <sub-title>Les Pollueurs</sub-title>
+    
+    
+    <category>Series</category>
+    
+    
+    <category>Action</category>
+    
+  
+  </programme>
+  
+  
   <programme channel="ina70.fr" start="20261216140000 +0100" stop="20261216180000 +0100">
     
     
@@ -1689,10 +1650,10 @@
     <series-id system="pluto">65c0ea49e764c00014458ef9</series-id>
     
     
-    <category>Series</category>
-    
-    
     <category>Entertainment</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -1722,10 +1683,10 @@
     <series-id system="pluto">65c0ea49e764c00014458ef9</series-id>
     
     
-    <category>Series</category>
-    
-    
     <category>Entertainment</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -1755,10 +1716,10 @@
     <series-id system="pluto">65c0ea49e764c00014458ef9</series-id>
     
     
-    <category>Series</category>
-    
-    
     <category>Entertainment</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -1788,10 +1749,10 @@
     <series-id system="pluto">65c0ea49e764c00014458ef9</series-id>
     
     
-    <category>Series</category>
-    
-    
     <category>Entertainment</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -1821,10 +1782,10 @@
     <series-id system="pluto">65c0ea49e764c00014458ef9</series-id>
     
     
-    <category>Series</category>
-    
-    
     <category>Entertainment</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -1854,262 +1815,10 @@
     <series-id system="pluto">65c0ea49e764c00014458ef9</series-id>
     
     
-    <category>Series</category>
-    
-    
     <category>Entertainment</category>
     
-  
-  </programme>
-  
-  
-  <programme channel="cestpassorcier.fr" start="20261216133644 +0100" stop="20261216140844 +0100">
-    
-    
-    <title>C'est Pas Sorcier: Les déchets nucléaires</title>
-    
-    
-    <episode-num system="onscreen">S01E48</episode-num>
-    
-    
-    <episode-num system="pluto">64671fde91275e001ab75826</episode-num>
-    
-    
-    <episode-num system="original-air-date">19950101000000 +0000</episode-num>
-    
-    
-    <desc>Le camion de C'EST PAS SORCIER s'arrête à la centrale nucléaire de Cattenom en Moselle pour savoir ce que l'on fait de tous les déchets radioactifs. C'est à la Hague que l'on retrouve ensuite l'équipe de C'est Pas Sorcier.</desc>
-    
-    
-    <icon src="https://images.pluto.tv/series/6464dc8617da09001a0f44ed/tile_1768261440257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    
-    
-    <date>19950101</date>
-    
-    
-    <series-id system="pluto">6464dc8617da09001a0f44ed</series-id>
-    
-    
-    <sub-title>Les déchets nucléaires</sub-title>
-    
-    
-    <category>Educational</category>
-    
     
     <category>Series</category>
-    
-    
-    <category>Science</category>
-    
-  
-  </programme>
-  
-  
-  <programme channel="cestpassorcier.fr" start="20261216140844 +0100" stop="20261216144044 +0100">
-    
-    
-    <title>C'est Pas Sorcier: Les orages</title>
-    
-    
-    <episode-num system="onscreen">S01E407</episode-num>
-    
-    
-    <episode-num system="pluto">647088c1eead4c001b60c487</episode-num>
-    
-    
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    
-    
-    <desc>Chaque année en France, les orages font d’importants dégâts et environ une dizaine de personnes sont victimes de la foudre.</desc>
-    
-    
-    <icon src="https://images.pluto.tv/series/6464dc8617da09001a0f44ed/tile_1768261440257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    
-    
-    <date>00010101</date>
-    
-    
-    <series-id system="pluto">6464dc8617da09001a0f44ed</series-id>
-    
-    
-    <sub-title>Les orages</sub-title>
-    
-    
-    <category>Educational</category>
-    
-    
-    <category>Series</category>
-    
-    
-    <category>Science</category>
-    
-  
-  </programme>
-  
-  
-  <programme channel="cestpassorcier.fr" start="20261216144044 +0100" stop="20261216151244 +0100">
-    
-    
-    <title>C'est Pas Sorcier: Rungis</title>
-    
-    
-    <episode-num system="onscreen">S01E85</episode-num>
-    
-    
-    <episode-num system="pluto">646737c45348f4001a657eac</episode-num>
-    
-    
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    
-    
-    <desc>Direction le marché de Rungis, le plus grand marché de produits frais au monde. Fred y passe la nuit et parcourt en vélo les 232 hectares que recouvrent ce marché, où se croisent 20 000 acheteurs en moyenne.</desc>
-    
-    
-    <icon src="https://images.pluto.tv/series/6464dc8617da09001a0f44ed/tile_1768261440257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    
-    
-    <date>00010101</date>
-    
-    
-    <series-id system="pluto">6464dc8617da09001a0f44ed</series-id>
-    
-    
-    <sub-title>Rungis</sub-title>
-    
-    
-    <category>Educational</category>
-    
-    
-    <category>Series</category>
-    
-    
-    <category>Science</category>
-    
-  
-  </programme>
-  
-  
-  <programme channel="cestpassorcier.fr" start="20261216151244 +0100" stop="20261216154444 +0100">
-    
-    
-    <title>C'est Pas Sorcier: Des hommes de toutes les couleurs</title>
-    
-    
-    <episode-num system="onscreen">S01E101</episode-num>
-    
-    
-    <episode-num system="pluto">64675111eead4c001b32f1bc</episode-num>
-    
-    
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    
-    
-    <desc>Fred et Jamy partent au Musée de l'Homme à la recherche de notre ancêtre et interviewent le généticien André Langaney. Pourquoi existent-ils des hommes de différentes couleurs ?</desc>
-    
-    
-    <icon src="https://images.pluto.tv/series/6464dc8617da09001a0f44ed/tile_1768261440257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    
-    
-    <date>00010101</date>
-    
-    
-    <series-id system="pluto">6464dc8617da09001a0f44ed</series-id>
-    
-    
-    <sub-title>Des hommes de toutes les couleurs</sub-title>
-    
-    
-    <category>Educational</category>
-    
-    
-    <category>Series</category>
-    
-    
-    <category>Science</category>
-    
-  
-  </programme>
-  
-  
-  <programme channel="cestpassorcier.fr" start="20261216154444 +0100" stop="20261216161644 +0100">
-    
-    
-    <title>C'est Pas Sorcier: Les Champs Elysées</title>
-    
-    
-    <episode-num system="onscreen">S01E406</episode-num>
-    
-    
-    <episode-num system="pluto">64708764274ca8001a33754f</episode-num>
-    
-    
-    <episode-num system="original-air-date">20070101000000 +0000</episode-num>
-    
-    
-    <desc>Depuis 1880, elle accueille le défilé militaire du 14 juillet. En août 1944, à la Libération de Paris, la foule s'y presse pour fêter le général De Gaulle. Et en juillet 1998, une marée humaine s'y réunit pour célébrer la victoire de la France.</desc>
-    
-    
-    <icon src="https://images.pluto.tv/series/6464dc8617da09001a0f44ed/tile_1768261440257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    
-    
-    <date>20070101</date>
-    
-    
-    <series-id system="pluto">6464dc8617da09001a0f44ed</series-id>
-    
-    
-    <sub-title>Les Champs Elysées</sub-title>
-    
-    
-    <category>Educational</category>
-    
-    
-    <category>Series</category>
-    
-    
-    <category>Science</category>
-    
-  
-  </programme>
-  
-  
-  <programme channel="cestpassorcier.fr" start="20261216161644 +0100" stop="20261216164944 +0100">
-    
-    
-    <title>C'est Pas Sorcier: Les chasseurs d'épaves</title>
-    
-    
-    <episode-num system="onscreen">S01E73</episode-num>
-    
-    
-    <episode-num system="pluto">64673234274ca8001a072529</episode-num>
-    
-    
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    
-    
-    <desc>Fred et Jamy partent fouiller sous les mers dans un chantier d’archéologie sous-marine. Ils espèrent retrouver les traces de notre passé, reconstituer des civilisations disparues…</desc>
-    
-    
-    <icon src="https://images.pluto.tv/series/6464dc8617da09001a0f44ed/tile_1768261440257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    
-    
-    <date>00010101</date>
-    
-    
-    <series-id system="pluto">6464dc8617da09001a0f44ed</series-id>
-    
-    
-    <sub-title>Les chasseurs d'épaves</sub-title>
-    
-    
-    <category>Educational</category>
-    
-    
-    <category>Series</category>
-    
-    
-    <category>Science</category>
     
   
   </programme>
@@ -2145,10 +1854,10 @@
     <sub-title>Au temps des gaulois</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Documentary</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2187,10 +1896,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2229,10 +1938,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2271,10 +1980,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2313,10 +2022,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2355,10 +2064,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2397,10 +2106,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2439,10 +2148,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2481,10 +2190,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2523,10 +2232,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2565,10 +2274,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2607,10 +2316,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2646,10 +2355,10 @@
     <sub-title>Dyslexie, dyspraxie... Ces mystérieux troubles de l'apprentissage</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Documentary</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2685,10 +2394,10 @@
     <sub-title>Les trésors des salins du midi</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Documentary</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2727,10 +2436,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2766,10 +2475,10 @@
     <sub-title>Pandas : des géants super star !</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Documentary</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2808,10 +2517,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2850,10 +2559,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2889,10 +2598,10 @@
     <sub-title>Vivre en plein désert</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Documentary</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2928,10 +2637,10 @@
     <sub-title>La plage et ses dangers</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Documentary</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -2970,10 +2679,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -3012,10 +2721,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -3054,10 +2763,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -3096,10 +2805,10 @@
     <category>Educational</category>
     
     
-    <category>Series</category>
-    
-    
     <category>Science</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -3138,73 +2847,256 @@
     <category>Educational</category>
     
     
+    <category>Science</category>
+    
+    
     <category>Series</category>
+    
+  
+  </programme>
+  
+  
+  <programme channel="cestpassorcier.fr" start="20261217061544 +0100" stop="20261217064744 +0100">
+    
+    
+    <title>C'est Pas Sorcier: Les Trésors : baie d'Alexandrie</title>
+    
+    
+    <episode-num system="onscreen">S01E400</episode-num>
+    
+    
+    <episode-num system="pluto">64708605a7ef77001aa7e059</episode-num>
+    
+    
+    <episode-num system="original-air-date">20070101000000 +0000</episode-num>
+    
+    
+    <desc>Pour saluer les Journées du patrimoine, C’est pas sorcier décide de remonter le temps. Sabine et Jamy plongent au 6ème siècle avant Jésus-Christ et nous entraînent à la découverte du port d’Alexandrie et des cités englouties de la baie d’Aboukir.</desc>
+    
+    
+    <icon src="https://images.pluto.tv/series/6464dc8617da09001a0f44ed/tile_1768261440257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    
+    
+    <date>20070101</date>
+    
+    
+    <series-id system="pluto">6464dc8617da09001a0f44ed</series-id>
+    
+    
+    <sub-title>Les Trésors : baie d'Alexandrie</sub-title>
+    
+    
+    <category>Educational</category>
     
     
     <category>Science</category>
     
-  
-  </programme>
-  
-  
-  <programme channel="cinéwesternbyplutotv.fr" start="20261216132105 +0100" stop="20261216150847 +0100">
     
-    
-    <title>Catherine de Russie</title>
-    
-    
-    <episode-num system="original-air-date">19630112000000 +0000</episode-num>
-    
-    
-    <desc>A la fin du XVIIIe siècle, à Saint-Pétersbourg, le grand-duc Pierre et sa femme Catherine se préparent à hériter de la couronne de Russie, sans se préoccuper du sort misérable du peuple qu'ils auront à gouverner.</desc>
-    
-    
-    <icon src="https://images.pluto.tv/episodes/685bab190d69b4d354bf5552/poster_1778873775719.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    
-    
-    <date>19630112</date>
-    
-    
-    <series-id system="pluto">685bab180d69b4d354bf5534</series-id>
-    
-    
-    <category>Western</category>
-    
-    
-    <category>Movie</category>
+    <category>Series</category>
     
   
   </programme>
   
   
-  <programme channel="cinéwesternbyplutotv.fr" start="20261216150847 +0100" stop="20261216165611 +0100">
+  <programme channel="cestpassorcier.fr" start="20261217064744 +0100" stop="20261217071944 +0100">
     
     
-    <title>Five Card Stud</title>
+    <title>C'est Pas Sorcier: Les crocodiles</title>
     
     
-    <episode-num system="original-air-date">19680101000000 +0000</episode-num>
+    <episode-num system="onscreen">S01E123</episode-num>
     
     
-    <desc>Après qu'un joueur de cartes ait été surpris en train de tricher, il se fait lyncher par les ivrognes contre lesquels il jouait. Peu après, les agresseurs commencent à être assassinés l'un après l'autre, tous par pendaison.</desc>
+    <episode-num system="pluto">646753e7188649001a363fda</episode-num>
     
     
-    <icon src="https://images.pluto.tv/episodes/661cc545b4334b001317a08b/poster_1784032922277.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
     
     
-    <date>19680101</date>
+    <desc>Le camion de Fred et Jamy nous emmène à la ferme aux crocodiles de Pierrelatte dans la Drôme. Cette visite guidée va nous permettre de mieux connaître la famille des crocodiliens : crocodiles, alligators, caïmans et d’apprendre à les distinguer.</desc>
     
     
-    <series-id system="pluto">661cc544b4334b001317a06e</series-id>
+    <icon src="https://images.pluto.tv/series/6464dc8617da09001a0f44ed/tile_1768261440257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     
     
-    <category>Western</category>
+    <date>00010101</date>
     
     
-    <category>Action</category>
+    <series-id system="pluto">6464dc8617da09001a0f44ed</series-id>
     
     
-    <category>Movie</category>
+    <sub-title>Les crocodiles</sub-title>
+    
+    
+    <category>Educational</category>
+    
+    
+    <category>Science</category>
+    
+    
+    <category>Series</category>
+    
+  
+  </programme>
+  
+  
+  <programme channel="cestpassorcier.fr" start="20261217071944 +0100" stop="20261217075144 +0100">
+    
+    
+    <title>C'est Pas Sorcier: Lucy nehenderthal cro magnon</title>
+    
+    
+    <episode-num system="onscreen">S01E12</episode-num>
+    
+    
+    <episode-num system="pluto">6464de0cf2a541001b7b7773</episode-num>
+    
+    
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    
+    
+    <desc>A la recherche de nos ancêtres et de leur mode de vie, nous visitons la "maison" de Cro-magnon. En compagnie d'archéologues, Fred et Jamy nous font découvrir les gestes quotidiens des "premiers" hommes.</desc>
+    
+    
+    <icon src="https://images.pluto.tv/series/6464dc8617da09001a0f44ed/tile_1768261440257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    
+    
+    <date>00010101</date>
+    
+    
+    <series-id system="pluto">6464dc8617da09001a0f44ed</series-id>
+    
+    
+    <sub-title>Lucy nehenderthal cro magnon</sub-title>
+    
+    
+    <category>Educational</category>
+    
+    
+    <category>Science</category>
+    
+    
+    <category>Series</category>
+    
+  
+  </programme>
+  
+  
+  <programme channel="cestpassorcier.fr" start="20261217075144 +0100" stop="20261217082344 +0100">
+    
+    
+    <title>C'est Pas Sorcier</title>
+    
+    
+    <episode-num system="onscreen">S01E529</episode-num>
+    
+    
+    <episode-num system="pluto">674828b33b8ac600135a696d</episode-num>
+    
+    
+    <episode-num system="original-air-date">20120101000000 +0000</episode-num>
+    
+    
+    <desc>Pour les amateurs de glisse et d’alpinisme, la montagne est un immense terrain de jeu et un espace de liberté sans limites. Mais elle est truffée de pièges qui peuvent se refermer sur les plus imprudents.</desc>
+    
+    
+    <icon src="https://images.pluto.tv/series/6464dc8617da09001a0f44ed/tile_1768261440257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    
+    
+    <date>20120101</date>
+    
+    
+    <series-id system="pluto">6464dc8617da09001a0f44ed</series-id>
+    
+    
+    <sub-title>Les pièges de la montagne</sub-title>
+    
+    
+    <category>Documentary</category>
+    
+    
+    <category>Series</category>
+    
+  
+  </programme>
+  
+  
+  <programme channel="cestpassorcier.fr" start="20261217082344 +0100" stop="20261217085544 +0100">
+    
+    
+    <title>C'est Pas Sorcier: C'est le printemps</title>
+    
+    
+    <episode-num system="onscreen">S01E343</episode-num>
+    
+    
+    <episode-num system="pluto">64706f79442733001acd072b</episode-num>
+    
+    
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    
+    
+    <desc>Le printemps, c'est la saison du renouveau. Après de longs mois de repos, la nature reprend vie. C'est le soleil qui va donner le signal de la sortie de l'hiver.</desc>
+    
+    
+    <icon src="https://images.pluto.tv/series/6464dc8617da09001a0f44ed/tile_1768261440257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    
+    
+    <date>00010101</date>
+    
+    
+    <series-id system="pluto">6464dc8617da09001a0f44ed</series-id>
+    
+    
+    <sub-title>C'est le printemps</sub-title>
+    
+    
+    <category>Educational</category>
+    
+    
+    <category>Science</category>
+    
+    
+    <category>Series</category>
+    
+  
+  </programme>
+  
+  
+  <programme channel="cestpassorcier.fr" start="20261217085544 +0100" stop="20261217092744 +0100">
+    
+    
+    <title>C'est Pas Sorcier</title>
+    
+    
+    <episode-num system="onscreen">S01E520</episode-num>
+    
+    
+    <episode-num system="pluto">6747518ca7fde50013e47ceb</episode-num>
+    
+    
+    <episode-num system="original-air-date">20120101000000 +0000</episode-num>
+    
+    
+    <desc>En 2010, les accidents de la route ont fait 3992 tués et à peu près autant de personnes handicapées lourdement. Un grand nombre de ces drames ont lieu sur des trajets quotidiens ou dans des situations apparemment sans risque.</desc>
+    
+    
+    <icon src="https://images.pluto.tv/series/6464dc8617da09001a0f44ed/tile_1768261440257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    
+    
+    <date>20120101</date>
+    
+    
+    <series-id system="pluto">6464dc8617da09001a0f44ed</series-id>
+    
+    
+    <sub-title>Sécurité routière</sub-title>
+    
+    
+    <category>Documentary</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -3231,13 +3123,13 @@
     <series-id system="pluto">661fd1b22fd04d00134fbe5b</series-id>
     
     
-    <category>Western</category>
+    <category>Movie</category>
     
     
     <category>Action</category>
     
     
-    <category>Movie</category>
+    <category>Western</category>
     
   
   </programme>
@@ -3264,10 +3156,10 @@
     <series-id system="pluto">68db93a0e466f791b5daa7af</series-id>
     
     
-    <category>Western</category>
-    
-    
     <category>Movie</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -3294,13 +3186,13 @@
     <series-id system="pluto">660a89d83e3d50001338a8b2</series-id>
     
     
-    <category>Western</category>
+    <category>Movie</category>
     
     
     <category>Action</category>
     
     
-    <category>Movie</category>
+    <category>Western</category>
     
   
   </programme>
@@ -3327,10 +3219,10 @@
     <series-id system="pluto">68daa06033c9798391dff07a</series-id>
     
     
-    <category>Western</category>
-    
-    
     <category>Movie</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -3357,13 +3249,13 @@
     <series-id system="pluto">661ccc3b0fb7c10013c67472</series-id>
     
     
-    <category>Western</category>
+    <category>Movie</category>
     
     
     <category>Action</category>
     
     
-    <category>Movie</category>
+    <category>Western</category>
     
   
   </programme>
@@ -3390,10 +3282,10 @@
     <series-id system="pluto">678abbef2b5ea00013e43198</series-id>
     
     
-    <category>Western</category>
-    
-    
     <category>Movie</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -3420,10 +3312,10 @@
     <series-id system="pluto">66d039f9d4046000134cc79e</series-id>
     
     
-    <category>Western</category>
-    
-    
     <category>Movie</category>
+    
+    
+    <category>Western</category>
     
   
   </programme>
@@ -3450,127 +3342,73 @@
     <series-id system="pluto">60702db5f6870e001a5c57ac</series-id>
     
     
+    <category>Movie</category>
+    
+    
     <category>Western</category>
+    
+  
+  </programme>
+  
+  
+  <programme channel="cinéwesternbyplutotv.fr" start="20261217062221 +0100" stop="20261217075217 +0100">
+    
+    
+    <title>Pistolets pour un massacre</title>
+    
+    
+    <episode-num system="original-air-date">19680101000000 +0000</episode-num>
+    
+    
+    <desc>De retour de la guerre civile, Jim Slade découvre ses parents assassinés dans leur ferme. Le bruit court que le gang dirigé par Corbett a commis le crime. Jim veut se venger. Pour se procurer de l'argent, il accepte le poste de shérif.</desc>
+    
+    
+    <icon src="https://images.pluto.tv/episodes/68db93a6e466f791b5db7b20/poster_1759220648952.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    
+    
+    <date>19680101</date>
+    
+    
+    <series-id system="pluto">68db93a5e466f791b5db7b02</series-id>
     
     
     <category>Movie</category>
     
-  
-  </programme>
-  
-  
-  <programme channel="missionimpossible.fr" start="20261216131338 +0100" stop="20261216141036 +0100">
     
-    
-    <title>Mission: Impossible</title>
-    
-    
-    <episode-num system="onscreen">S02E201</episode-num>
-    
-    
-    <episode-num system="pluto">6821e595afe56ba72ec42647</episode-num>
-    
-    
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    
-    
-    <desc>Une grave menace pour la sécurité nationale est posée lorsqu'un agent ennemi kidnappe deux des trois scientifiques clés qui connaissent collectivement la formule de la bombe au cobalt.</desc>
-    
-    
-    <icon src="https://images.pluto.tv/series/681e008ea21058b98fb2d6e7/tile_1768266010996.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    
-    
-    <date>00010101</date>
-    
-    
-    <series-id system="pluto">681e008ea21058b98fb2d6e7</series-id>
-    
-    
-    <sub-title>Les survivants</sub-title>
-    
-    
-    <category>Series</category>
-    
-    
-    <category>Action</category>
+    <category>Western</category>
     
   
   </programme>
   
   
-  <programme channel="missionimpossible.fr" start="20261216141036 +0100" stop="20261216150736 +0100">
+  <programme channel="cinéwesternbyplutotv.fr" start="20261217075217 +0100" stop="20261217093152 +0100">
     
     
-    <title>Mission: Impossible</title>
+    <title>Buckskin</title>
     
     
-    <episode-num system="onscreen">S02E202</episode-num>
+    <episode-num system="original-air-date">19680501000000 +0000</episode-num>
     
     
-    <episode-num system="pluto">6821e598afe56ba72ec48839</episode-num>
+    <desc>En 1881, un propriétaire terrien tente de se débarrasser de colons en construisant un barrage qui les prive d'eau ..</desc>
     
     
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <icon src="https://images.pluto.tv/episodes/6619308f2fd04d00130c9e6e/poster_1782140401604.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     
     
-    <desc>L'Impossible Missions Force affronte un pirate de l'air et un commandant de prison déloyal.</desc>
+    <date>19680501</date>
     
     
-    <icon src="https://images.pluto.tv/series/681e008ea21058b98fb2d6e7/tile_1768266010996.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <series-id system="pluto">661930512fd04d00130c9e4f</series-id>
     
     
-    <date>00010101</date>
-    
-    
-    <series-id system="pluto">681e008ea21058b98fb2d6e7</series-id>
-    
-    
-    <sub-title>Le Trésor</sub-title>
-    
-    
-    <category>Series</category>
+    <category>Movie</category>
     
     
     <category>Action</category>
     
-  
-  </programme>
-  
-  
-  <programme channel="missionimpossible.fr" start="20261216150736 +0100" stop="20261216160436 +0100">
     
-    
-    <title>Mission: Impossible</title>
-    
-    
-    <episode-num system="onscreen">S02E203</episode-num>
-    
-    
-    <episode-num system="pluto">6821e70500cabfe6fea16e3b</episode-num>
-    
-    
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    
-    
-    <desc>L'Impossible Missions Force est envoyée dans la zone Est de Berlin.</desc>
-    
-    
-    <icon src="https://images.pluto.tv/series/681e008ea21058b98fb2d6e7/tile_1768266010996.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    
-    
-    <date>00010101</date>
-    
-    
-    <series-id system="pluto">681e008ea21058b98fb2d6e7</series-id>
-    
-    
-    <sub-title>La Banque</sub-title>
-    
-    
-    <category>Series</category>
-    
-    
-    <category>Action</category>
+    <category>Western</category>
     
   
   </programme>
@@ -4161,157 +3999,118 @@
   </programme>
   
   
-  <programme channel="rex.fr" start="20261216132142 +0100" stop="20261216141154 +0100">
+  <programme channel="missionimpossible.fr" start="20261217061906 +0100" stop="20261217071603 +0100">
     
     
-    <title>Rex, chien flic</title>
+    <title>Mission: Impossible</title>
     
     
-    <episode-num system="onscreen">S11E145</episode-num>
+    <episode-num system="onscreen">S02E219</episode-num>
     
     
-    <episode-num system="pluto">6a1690d17c106482459c2639</episode-num>
+    <episode-num system="pluto">6821da511426f2773e5ae651</episode-num>
     
     
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <episode-num system="original-air-date">19670101000000 +0000</episode-num>
     
     
-    <desc>Toni Miani, vingt ans, est mortellement touché d'un coup de couteau dans le dos durant sa soirée d'anniversaire. Etudiant brillant, les enquêteurs découvrent que le jeune homme s'adonnait au jeu de poker en ligne.</desc>
+    <desc>Jim Phelps vient en aide à un ami personnel.</desc>
     
     
-    <icon src="https://images.pluto.tv/series/6a0d6733aac2f7c6ecc1763e/tile_1779263284589.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <icon src="https://images.pluto.tv/series/681e008ea21058b98fb2d6e7/tile_1768266010996.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     
     
-    <date>00010101</date>
+    <date>19670101</date>
     
     
-    <series-id system="pluto">6a0d6733aac2f7c6ecc1763e</series-id>
+    <series-id system="pluto">681e008ea21058b98fb2d6e7</series-id>
     
     
-    <sub-title>Jeunesse dorée</sub-title>
+    <sub-title>Le Condamné</sub-title>
     
     
     <category>Series</category>
     
     
-    <category>Thriller</category>
+    <category>Action</category>
     
   
   </programme>
   
   
-  <programme channel="rex.fr" start="20261216141154 +0100" stop="20261216150130 +0100">
+  <programme channel="missionimpossible.fr" start="20261217071603 +0100" stop="20261217081258 +0100">
     
     
-    <title>Rex, chien flic</title>
+    <title>Mission: Impossible</title>
     
     
-    <episode-num system="onscreen">S11E146</episode-num>
+    <episode-num system="onscreen">S02E220</episode-num>
     
     
-    <episode-num system="pluto">6a1690d37c106482459c8845</episode-num>
+    <episode-num system="pluto">6821de8d02c81f741838c0c4</episode-num>
     
     
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
     
     
-    <desc>Rex suit une formation et obtient son diplôme de chien policier. Parallèlement, la comtesse Clotilde Sanfelice, 65 ans, fait une chute mortelle de sa fenêtre. Suicide ou meurtre ? Des traces de lutte sontrelevées dans la salle à manger.</desc>
+    <desc>Détruire un réseau de drogue est la tâche du FMI.</desc>
     
     
-    <icon src="https://images.pluto.tv/series/6a0d6733aac2f7c6ecc1763e/tile_1779263284589.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <icon src="https://images.pluto.tv/series/681e008ea21058b98fb2d6e7/tile_1768266010996.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     
     
     <date>00010101</date>
     
     
-    <series-id system="pluto">6a0d6733aac2f7c6ecc1763e</series-id>
+    <series-id system="pluto">681e008ea21058b98fb2d6e7</series-id>
     
     
-    <sub-title>C'était elle</sub-title>
+    <sub-title>Le Faussaire</sub-title>
     
     
     <category>Series</category>
     
     
-    <category>Thriller</category>
+    <category>Action</category>
     
   
   </programme>
   
   
-  <programme channel="rex.fr" start="20261216150130 +0100" stop="20261216155052 +0100">
+  <programme channel="missionimpossible.fr" start="20261217081258 +0100" stop="20261217090953 +0100">
     
     
-    <title>Rex, chien flic</title>
+    <title>Mission: Impossible</title>
     
     
-    <episode-num system="onscreen">S11E147</episode-num>
+    <episode-num system="onscreen">S02E221</episode-num>
     
     
-    <episode-num system="pluto">6a1690d67c106482459cea51</episode-num>
-    
-    
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    
-    
-    <desc>Le grand astronome Augusto Varinelli vient d'être retrouvé les yeux brûlés à l'acide. Le produit a été introduit à son insu dans son collyre. L'homme est connu pour avoir découvert le 5 février 1985 une comète portant son nom.</desc>
-    
-    
-    <icon src="https://images.pluto.tv/series/6a0d6733aac2f7c6ecc1763e/tile_1779263284589.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    
-    
-    <date>00010101</date>
-    
-    
-    <series-id system="pluto">6a0d6733aac2f7c6ecc1763e</series-id>
-    
-    
-    <sub-title>Le secret de la comète</sub-title>
-    
-    
-    <category>Series</category>
-    
-    
-    <category>Thriller</category>
-    
-  
-  </programme>
-  
-  
-  <programme channel="rex.fr" start="20261216155052 +0100" stop="20261216164116 +0100">
-    
-    
-    <title>Rex, chien flic</title>
-    
-    
-    <episode-num system="onscreen">S11E148</episode-num>
-    
-    
-    <episode-num system="pluto">6a1690d87c106482459d4c5d</episode-num>
+    <episode-num system="pluto">6821e592afe56ba72ec3c455</episode-num>
     
     
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
     
     
-    <desc>Le 7 octobre 1993, une jeune femme d'origine serbe, Milica Bilica, tombait d'un pont. L'enquête avait conclu à une mort par suicide. La jeune femme laissait une fillette, Ivana, adoptée par ses patrons, chez qui elle était employée de maison.</desc>
+    <desc>Le dirigeant du FMI, Jim Phelps, est accusé de meurtre.</desc>
     
     
-    <icon src="https://images.pluto.tv/series/6a0d6733aac2f7c6ecc1763e/tile_1779263284589.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <icon src="https://images.pluto.tv/series/681e008ea21058b98fb2d6e7/tile_1768266010996.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     
     
     <date>00010101</date>
     
     
-    <series-id system="pluto">6a0d6733aac2f7c6ecc1763e</series-id>
+    <series-id system="pluto">681e008ea21058b98fb2d6e7</series-id>
     
     
-    <sub-title>Affaire classée</sub-title>
+    <sub-title>La ville</sub-title>
     
     
     <category>Series</category>
     
     
-    <category>Thriller</category>
+    <category>Action</category>
     
   
   </programme>
@@ -4347,10 +4146,10 @@
     <sub-title>Musique Maestro !</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4386,10 +4185,10 @@
     <sub-title>Croisière mouvementée</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4425,10 +4224,10 @@
     <sub-title>La malédiction du Caravage</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4464,10 +4263,10 @@
     <sub-title>Zones d'ombre</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4503,10 +4302,10 @@
     <sub-title>Dans la gueule du loup</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4542,10 +4341,10 @@
     <sub-title>Tour de passe-passe</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4581,10 +4380,10 @@
     <sub-title>Une vieille promesse</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4620,10 +4419,10 @@
     <sub-title>Nid de guêpes</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4659,10 +4458,10 @@
     <sub-title>Mort en direct</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4698,10 +4497,10 @@
     <sub-title>La maison aux esprits</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4737,10 +4536,10 @@
     <sub-title>Nuit noire</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4776,10 +4575,10 @@
     <sub-title>Une vie pour une vie</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4815,10 +4614,10 @@
     <sub-title>Le troisième homme</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4854,10 +4653,10 @@
     <sub-title>Le protecteur</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4893,10 +4692,10 @@
     <sub-title>Famille désunie</sub-title>
     
     
-    <category>Series</category>
-    
-    
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
@@ -4932,10 +4731,127 @@
     <sub-title>Le tigre</sub-title>
     
     
+    <category>Thriller</category>
+    
+    
     <category>Series</category>
+    
+  
+  </programme>
+  
+  
+  <programme channel="rex.fr" start="20261217061338 +0100" stop="20261217070946 +0100">
+    
+    
+    <title>Rex, chien flic</title>
+    
+    
+    <episode-num system="onscreen">S13E165</episode-num>
+    
+    
+    <episode-num system="pluto">6a1706f17c10648245e8cc06</episode-num>
+    
+    
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    
+    
+    <desc>Un crime a eu lieu sur un plateau de tournage à Cinecitta : un revolver factice a été remplacé par une arme véritable et un coup de feu est parti. L'héroïne de la série a été tuée accidentellement.</desc>
+    
+    
+    <icon src="https://images.pluto.tv/series/6a0d6733aac2f7c6ecc1763e/tile_1779263284589.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    
+    
+    <date>00010101</date>
+    
+    
+    <series-id system="pluto">6a0d6733aac2f7c6ecc1763e</series-id>
+    
+    
+    <sub-title>Superstar</sub-title>
     
     
     <category>Thriller</category>
+    
+    
+    <category>Series</category>
+    
+  
+  </programme>
+  
+  
+  <programme channel="rex.fr" start="20261217070946 +0100" stop="20261217080544 +0100">
+    
+    
+    <title>Rex, chien flic</title>
+    
+    
+    <episode-num system="onscreen">S13E166</episode-num>
+    
+    
+    <episode-num system="pluto">6a1706fa7c10648245ea15f0</episode-num>
+    
+    
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    
+    
+    <desc>Antonio Pascoli, riche homme d'affaires, est retrouvé mort d'une crise cardiaque dans son sauna. Sur son répondeur, un message laissé à l'heure présumée de sa mort par Laura Ruggeri, sa compagne.</desc>
+    
+    
+    <icon src="https://images.pluto.tv/series/6a0d6733aac2f7c6ecc1763e/tile_1779263284589.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    
+    
+    <date>00010101</date>
+    
+    
+    <series-id system="pluto">6a0d6733aac2f7c6ecc1763e</series-id>
+    
+    
+    <sub-title>Un crime presque parfait</sub-title>
+    
+    
+    <category>Thriller</category>
+    
+    
+    <category>Series</category>
+    
+  
+  </programme>
+  
+  
+  <programme channel="rex.fr" start="20261217080544 +0100" stop="20261217090236 +0100">
+    
+    
+    <title>Rex, chien flic</title>
+    
+    
+    <episode-num system="onscreen">S13E167</episode-num>
+    
+    
+    <episode-num system="pluto">6a1706f77c10648245e9a205</episode-num>
+    
+    
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    
+    
+    <desc>Sur un chantier, un homme, Mario, tombe d'un échafaudage et se tue. Ce qui semble n'être qu'un malheureux accident devient suspect lorsque Rivera et Rex découvrent que Mario a eu une aventure avec la propriétaire de l'entreprise de construction...</desc>
+    
+    
+    <icon src="https://images.pluto.tv/series/6a0d6733aac2f7c6ecc1763e/tile_1779263284589.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    
+    
+    <date>00010101</date>
+    
+    
+    <series-id system="pluto">6a0d6733aac2f7c6ecc1763e</series-id>
+    
+    
+    <sub-title>La cicatrice</sub-title>
+    
+    
+    <category>Thriller</category>
+    
+    
+    <category>Series</category>
     
   
   </programme>
